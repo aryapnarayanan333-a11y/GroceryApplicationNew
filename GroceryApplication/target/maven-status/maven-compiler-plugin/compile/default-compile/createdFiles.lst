@@ -1,0 +1,12 @@
+utilities\waitUtility.class
+utilities\RandomDataUtility.class
+utilities\ScreenshotUtility.class
+projectpage\LoginPage.class
+utilities\ExtentReportUtility.class
+utilities\ExcelUtility.class
+utilities\PageUtility.class
+projectpage\ManageContactPage.class
+projectpage\AdminPage.class
+projectpage\HomePage.class
+projectpage\ManageNewsPage.class
+constant\Constant.class
